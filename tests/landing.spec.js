@@ -170,6 +170,13 @@ test('T13 no sideways scroll at 390 px (initial, errors, success)', async ({ pag
   if (!isLive) await page.screenshot({ path: `test-results/full-${test.info().project.name}.png`, fullPage: true });
 });
 
+test('T13b no sideways scroll at 390 px after success with a long unbroken name', async ({ page }) => {
+  await page.goto('./');
+  await fill(page, 'john.smith.longname@example.com' + 'x'.repeat(270), 'test@example.com');
+  await expect(page.locator('#signup-success')).toBeVisible();
+  await noSidewaysScroll(page);
+});
+
 test('T18 one inline script for the form, no external scripts or styles', async ({ page }) => {
   await page.goto('./');
   expect(await page.locator('script[src]').count()).toBe(0);
