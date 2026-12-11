@@ -23,88 +23,114 @@ const ogImage = new URL('og.png', canonical).href;
     </script>
   </head>
   <body>
-    <header class="wrap topbar">
-      <span class="logo">Versalo</span>
-      <a class="toplink" href="#signup">Sign up</a>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <span class="logo">Versalo</span>
+        <a class="pill pill-sm" href="#signup">Sign up</a>
+      </div>
     </header>
 
     <main>
-      <section class="wrap hero">
-        <p class="eyebrow">For Shopify store owners</p>
-        <h1>Sell in <span class="accent">30</span> languages by Friday</h1>
-        <p class="lead">
-          Versalo translates your Shopify store into 30 languages in one click.
-        </p>
-        <a class="button" href="#signup">Start for $19/month</a>
-      </section>
-
-      <section class="wrap benefits" aria-labelledby="benefits-title">
-        <h2 id="benefits-title" class="section-title">Why Versalo</h2>
-        <div class="benefit-list">
-          <article class="benefit" data-benefit>
-            <span class="num" aria-hidden="true">01</span>
-            <h3>One click, not one page at a time</h3>
-            <p>
-              No copying text page by page. One click starts the translation of your
-              store.
-            </p>
-          </article>
-          <article class="benefit" data-benefit>
-            <span class="num" aria-hidden="true">02</span>
-            <h3>30 languages for your shoppers</h3>
-            <p>
-              Your store is no longer limited to one language. Shoppers can read it in
-              30.
-            </p>
-          </article>
-          <article class="benefit" data-benefit>
-            <span class="num" aria-hidden="true">03</span>
-            <h3>Made for Shopify stores</h3>
-            <p>
-              Versalo is built for Shopify. You translate the store you already run.
-            </p>
-          </article>
+      <section class="hero">
+        <div class="glow glow-1" aria-hidden="true"></div>
+        <div class="glow glow-2" aria-hidden="true"></div>
+        <div class="wrap hero-content">
+          <p class="eyebrow load load-1">For Shopify store owners</p>
+          <h1 class="load-rise">Sell in <span class="accent">30</span> languages by Friday</h1>
+          <p class="lead load load-2">
+            Versalo translates your Shopify store into 30 languages in one click.
+          </p>
+          <a class="pill load load-3" href="#signup">Start for $19/month</a>
         </div>
       </section>
 
-      <section class="wrap pricing" aria-labelledby="pricing-title">
-        <h2 id="pricing-title" class="section-title">Pricing</h2>
-        <div class="card" data-pricing>
-          <h3 class="plan">Starter</h3>
-          <p class="price">$19<span>/month</span></p>
-          <p class="plan-text">Your Shopify store in 30 languages, in one click.</p>
-          <a class="button" href="#signup">Choose Starter</a>
+      <section class="band" aria-labelledby="benefits-title">
+        <div class="wrap">
+          <h2 id="benefits-title" class="section-title gradient reveal">Why Versalo</h2>
+          <div class="benefit-list">
+            <article class="card benefit reveal" data-benefit>
+              <div class="benefit-head">
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9l10.5 4.2-4.6 1.7-1.7 4.6z" /><path d="M3.5 3.5l2 2M9 2.5v2.5M2.5 9H5M14.5 4l-1.8 1.8M4 14.5l1.8-1.8" /></svg>
+                </span>
+                <h3>One click, not one page at a time</h3>
+              </div>
+              <p>
+                No copying text page by page. One click starts the translation of your
+                store.
+              </p>
+            </article>
+            <article class="card benefit reveal reveal-2" data-benefit>
+              <div class="benefit-head">
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" /></svg>
+                </span>
+                <h3>30 languages for your shoppers</h3>
+              </div>
+              <p>
+                Your store is no longer limited to one language. Shoppers can read it in
+                30.
+              </p>
+            </article>
+            <article class="card benefit reveal reveal-3" data-benefit>
+              <div class="benefit-head">
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z" /><path d="M9 10V7a3 3 0 0 1 6 0v3" /></svg>
+                </span>
+                <h3>Made for Shopify stores</h3>
+              </div>
+              <p>
+                Versalo is built for Shopify. You translate the store you already run.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="wrap signup" id="signup" aria-labelledby="signup-title">
-        <h2 id="signup-title" class="section-title">Sign up for Starter</h2>
-        <form id="signup-form" novalidate>
-          <div class="field">
-            <label for="name">Name</label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              autocomplete="name"
-              aria-describedby="name-error"
-            />
-            <p class="error" id="name-error" aria-live="polite"></p>
+      <section class="plain" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <h2 id="pricing-title" class="section-title reveal">Pricing</h2>
+          <div class="price-card rise" data-pricing>
+            <h3 class="plan">Starter</h3>
+            <p class="price">$19<span>/month</span></p>
+            <p class="plan-text">Your Shopify store in 30 languages, in one click.</p>
+            <a class="pill" href="#signup">Choose Starter</a>
           </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              autocomplete="email"
-              aria-describedby="email-error"
-            />
-            <p class="error" id="email-error" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="band signup" id="signup" aria-labelledby="signup-title">
+        <div class="wrap">
+          <h2 id="signup-title" class="section-title reveal">Sign up for Starter</h2>
+          <div class="card form-card rise">
+            <form id="signup-form" novalidate>
+              <div class="field">
+                <label for="name">Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  aria-describedby="name-error"
+                />
+                <p class="error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  aria-describedby="email-error"
+                />
+                <p class="error" id="email-error" aria-live="polite"></p>
+              </div>
+              <button class="pill pill-block" type="submit">Sign up</button>
+            </form>
+            <p id="signup-success" class="success" role="status" tabindex="-1" hidden></p>
           </div>
-          <button class="button" type="submit">Sign up</button>
-        </form>
-        <p id="signup-success" class="success" role="status" tabindex="-1" hidden></p>
+        </div>
       </section>
     </main>
 
@@ -161,12 +187,15 @@ const ogImage = new URL('og.png', canonical).href;
 
 <style is:global>
   :root {
-    --bg: #faf7f2;
-    --ink: #14110f;
-    --muted: #5c554f;
-    --line: #e4ddd3;
-    --accent: #c8361c;
-    --font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    --white: #fff;
+    --gray: #f5f5f7;
+    --ink: #1d1d1f;
+    --muted: #515154;
+    --line: #d2d2d7;
+    --accent: #0071e3;
+    --accent-hover: #0077ed;
+    --error: #e30000;
+    --font: -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue',
       Arial, sans-serif;
   }
 
@@ -182,11 +211,13 @@ const ogImage = new URL('og.png', canonical).href;
 
   body {
     margin: 0;
-    background: var(--bg);
+    background: var(--white);
     color: var(--ink);
     font-family: var(--font);
     font-size: 1.0625rem;
-    line-height: 1.55;
+    line-height: 1.47;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -199,50 +230,109 @@ const ogImage = new URL('og.png', canonical).href;
 
   .wrap {
     width: 100%;
-    max-width: 72rem;
+    max-width: 61.25rem;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 0 1.375rem;
   }
 
   .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.72);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .topbar-inner {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 1.25rem;
-    padding-bottom: 1.25rem;
+    height: 3rem;
   }
 
   .logo {
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    font-size: 1.25rem;
+    font-weight: 600;
+    font-size: 1.0625rem;
   }
 
-  .toplink {
-    color: var(--ink);
-    font-weight: 600;
+  .pill {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: 0;
+    border-radius: 980px;
+    background: var(--accent);
+    color: #fff;
+    font: inherit;
+    font-size: 1.0625rem;
+    font-weight: 400;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .pill:hover {
+    background: var(--accent-hover);
+  }
+
+  .pill-sm {
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8125rem;
+  }
+
+  .pill-block {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+
+  .pill:focus-visible,
+  input:focus-visible {
+    outline: 3px solid rgba(0, 113, 227, 0.4);
+    outline-offset: 2px;
   }
 
   .hero {
-    padding-top: 3.5rem;
-    padding-bottom: 4.5rem;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 5rem 0 5.5rem;
+  }
+
+  .hero-content {
+    position: relative;
+  }
+
+  /* Decorative glows: always inside the hero box (inset: 0), so nothing sticks out sideways. */
+  .glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .glow-1 {
+    background: radial-gradient(34rem 34rem at 0% 0%, rgba(0, 113, 227, 0.16), rgba(0, 113, 227, 0) 70%);
+  }
+
+  .glow-2 {
+    background: radial-gradient(30rem 30rem at 100% 100%, rgba(122, 63, 242, 0.14), rgba(122, 63, 242, 0) 70%);
   }
 
   .eyebrow {
-    font-size: 0.8125rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size: 1.1875rem;
+    font-weight: 600;
     color: var(--muted);
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.75rem;
   }
 
   h1 {
-    font-size: clamp(2.75rem, 11vw, 7rem);
-    line-height: 0.98;
-    letter-spacing: -0.045em;
-    font-weight: 800;
-    max-width: 11ch;
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    max-width: 12ch;
+    margin: 0 auto;
   }
 
   .accent {
@@ -250,114 +340,126 @@ const ogImage = new URL('og.png', canonical).href;
   }
 
   .lead {
-    margin-top: 1.5rem;
-    max-width: 34rem;
-    font-size: 1.25rem;
+    margin: 1.25rem auto 2rem;
+    max-width: 32rem;
+    font-size: clamp(1.1875rem, 2.5vw, 1.5rem);
+    line-height: 1.35;
     color: var(--muted);
   }
 
-  .button {
-    display: inline-block;
-    margin-top: 2rem;
-    padding: 0.95rem 1.6rem;
-    border: 0;
-    border-radius: 999px;
-    background: var(--accent);
-    color: #fff;
-    font: inherit;
-    font-weight: 700;
-    text-decoration: none;
-    cursor: pointer;
+  .band {
+    background: var(--gray);
+    padding: 5rem 0;
   }
 
-  .button:hover {
-    background: var(--ink);
-  }
-
-  .button:focus-visible,
-  input:focus-visible,
-  .toplink:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: 3px;
+  .plain {
+    padding: 5rem 0;
   }
 
   .section-title {
-    font-size: 0.8125rem;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.08;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--muted);
-    padding-bottom: 1rem;
-    border-bottom: 2px solid var(--ink);
+    letter-spacing: -0.01em;
+    margin-bottom: 2.5rem;
   }
 
-  .benefits,
-  .pricing,
-  .signup {
-    padding-bottom: 4.5rem;
+  .card {
+    background: var(--white);
+    border-radius: 1.75rem;
+    padding: 2rem 1.75rem;
+  }
+
+  .gradient {
+    background: linear-gradient(90deg, #0071e3, #7a3ff2);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .benefit-list {
+    display: grid;
+    gap: 1.25rem;
   }
 
   .benefit {
     display: grid;
-    grid-template-columns: 3rem 1fr;
-    column-gap: 1rem;
-    padding: 1.75rem 0;
-    border-bottom: 1px solid var(--line);
+    grid-template-rows: auto 1fr;
+    align-content: start;
   }
 
-  .num {
-    grid-row: span 2;
-    font-weight: 800;
+  .benefit-head {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 0.75rem;
+    background: #e8f1fc;
     color: var(--accent);
   }
 
   .benefit h3 {
-    font-size: 1.5rem;
+    font-size: 1.3125rem;
     line-height: 1.2;
-    letter-spacing: -0.02em;
-    margin-bottom: 0.5rem;
+    font-weight: 600;
   }
 
   .benefit p {
-    color: var(--muted);
+    color: #424245;
+    font-size: 1.0625rem;
+    line-height: 1.5;
   }
 
-  .card {
-    margin-top: 2rem;
-    max-width: 26rem;
-    padding: 2rem;
-    border: 2px solid var(--ink);
-    border-radius: 1.25rem;
-    background: #fff;
+  .price-card {
+    max-width: 24rem;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    border-radius: 1.75rem;
+    background: var(--gray);
+    text-align: center;
   }
 
   .plan {
-    font-size: 1.25rem;
+    font-size: 1.5rem;
+    font-weight: 600;
   }
 
   .price {
-    margin-top: 0.75rem;
+    margin: 0.75rem 0 0.5rem;
     font-size: 3.5rem;
-    font-weight: 800;
-    letter-spacing: -0.04em;
+    font-weight: 700;
+    letter-spacing: -0.02em;
     line-height: 1;
   }
 
   .price span {
-    font-size: 1.125rem;
-    font-weight: 600;
+    font-size: 1.1875rem;
+    font-weight: 400;
     letter-spacing: 0;
     color: var(--muted);
   }
 
   .plan-text {
-    margin-top: 1rem;
     color: var(--muted);
+    margin-bottom: 1.75rem;
   }
 
-  form {
-    margin-top: 2rem;
-    max-width: 26rem;
+  .signup {
+    scroll-margin-top: 3rem;
+  }
+
+  .form-card {
+    max-width: 28rem;
+    margin: 0 auto;
   }
 
   .field + .field {
@@ -366,7 +468,8 @@ const ogImage = new URL('og.png', canonical).href;
 
   label {
     display: block;
-    font-weight: 700;
+    font-size: 0.9375rem;
+    font-weight: 600;
     margin-bottom: 0.4rem;
   }
 
@@ -374,21 +477,24 @@ const ogImage = new URL('og.png', canonical).href;
     display: block;
     width: 100%;
     padding: 0.85rem 1rem;
-    border: 2px solid var(--ink);
+    border: 1px solid var(--line);
     border-radius: 0.75rem;
-    background: #fff;
+    background: var(--white);
     color: var(--ink);
     font: inherit;
   }
 
-  input[aria-invalid='true'] {
+  input:focus {
     border-color: var(--accent);
   }
 
+  input[aria-invalid='true'] {
+    border-color: var(--error);
+  }
+
   .error {
-    color: var(--accent);
-    font-size: 0.9375rem;
-    font-weight: 600;
+    color: var(--error);
+    font-size: 0.875rem;
     margin-top: 0.4rem;
   }
 
@@ -397,32 +503,139 @@ const ogImage = new URL('og.png', canonical).href;
   }
 
   .success {
-    margin-top: 2rem;
-    max-width: 26rem;
-    padding: 1.25rem 1.5rem;
-    border-left: 4px solid var(--accent);
-    background: #fff;
-    font-size: 1.25rem;
-    font-weight: 700;
+    font-size: 1.3125rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
     outline: none;
     overflow-wrap: anywhere;
   }
 
   @media (min-width: 48rem) {
     .benefit-list {
-      display: grid;
       grid-template-columns: repeat(3, 1fr);
-      column-gap: 2rem;
+      grid-template-rows: auto 1fr;
+      column-gap: 1.25rem;
+      row-gap: 0;
     }
 
+    /* Each card spans the 2 shared rows, so titles and texts line up across cards. */
     .benefit {
-      grid-template-columns: 1fr;
-      border-bottom: 0;
+      grid-row: span 2;
+      grid-template-rows: subgrid;
+    }
+  }
+
+  /* Motion: CSS only, no JavaScript. Content is never fully hidden. */
+  @media (prefers-reduced-motion: no-preference) {
+    .load {
+      animation: load-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
     }
 
-    .num {
-      grid-row: auto;
-      margin-bottom: 1rem;
+    .load-2 {
+      animation-delay: 0.15s;
+    }
+
+    .load-3 {
+      animation-delay: 0.3s;
+    }
+
+    .load-rise {
+      animation: rise-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    }
+
+    @keyframes load-in {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+    }
+
+    @keyframes rise-in {
+      from {
+        transform: translateY(16px);
+      }
+    }
+
+    @supports (animation-timeline: view()) {
+      .reveal {
+        animation: reveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 70%;
+      }
+
+      .reveal-2 {
+        animation-range: entry 10% entry 80%;
+      }
+
+      .reveal-3 {
+        animation-range: entry 20% entry 90%;
+      }
+
+      .rise {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 80%;
+      }
+
+      .hero-content {
+        animation: hero-parallax linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 90vh;
+      }
+
+      .glow-1 {
+        animation: glow-1 linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 100vh;
+      }
+
+      .glow-2 {
+        animation: glow-2 linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 100vh;
+      }
+
+      @keyframes reveal {
+        from {
+          opacity: 0.2;
+          transform: translateY(56px) scale(0.96);
+          filter: blur(6px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+          filter: none;
+        }
+      }
+
+      @keyframes rise {
+        from {
+          transform: translateY(64px) scale(0.94);
+        }
+        to {
+          transform: none;
+        }
+      }
+
+      @keyframes hero-parallax {
+        to {
+          transform: translateY(22vh) scale(0.92);
+          opacity: 0.35;
+        }
+      }
+
+      @keyframes glow-1 {
+        to {
+          transform: translateY(30vh);
+        }
+      }
+
+      @keyframes glow-2 {
+        to {
+          transform: translateY(-20vh);
+        }
+      }
     }
   }
 

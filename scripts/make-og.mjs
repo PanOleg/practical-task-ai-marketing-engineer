@@ -10,19 +10,20 @@ const html = `<!doctype html>
   html, body { margin: 0; }
   body {
     width: 1200px; height: 630px; box-sizing: border-box;
-    padding: 72px 80px; background: #faf7f2; color: #14110f;
-    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-    display: flex; flex-direction: column; justify-content: space-between;
+    background: #ffffff; color: #1d1d1f; text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
   }
-  .logo { font-size: 40px; font-weight: 800; letter-spacing: -0.02em; }
-  h1 { margin: 0; font-size: 116px; line-height: 0.98; letter-spacing: -0.045em; font-weight: 800; }
-  .accent { color: #c8361c; }
-  .foot { font-size: 30px; color: #5c554f; border-top: 3px solid #14110f; padding-top: 24px; }
+  .eyebrow { font-size: 34px; font-weight: 600; color: #6e6e73; margin-bottom: 18px; }
+  h1 { margin: 0; font-size: 104px; line-height: 1.05; letter-spacing: -0.015em; font-weight: 700; }
+  .accent { color: #0071e3; }
+  .pill { margin-top: 44px; background: #0071e3; color: #fff; border-radius: 980px; padding: 18px 40px; font-size: 32px; }
 </style></head>
 <body>
-  <div class="logo">Versalo</div>
+  <div class="eyebrow">Versalo for Shopify store owners</div>
   <h1>Sell in <span class="accent">30</span> languages<br>by Friday</h1>
-  <div class="foot">Shopify store translation in one click · Starter $19/month</div>
+  <div class="pill">Starter $19/month</div>
 </body></html>`;
 
 const browser = await chromium.launch();
