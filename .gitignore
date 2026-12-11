@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+test-results/
+playwright-report/
+lighthouse/
+.DS_Store
+# Local planning files, not part of the repository
+SPEC.md
+TRACKER.md

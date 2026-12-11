@@ -1,0 +1,22 @@
+{
+  "name": "practical-task-ai-marketing-engineer",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "og": "node scripts/make-og.mjs",
+    "test": "playwright test",
+    "test:live": "LIVE_URL=https://panoleg.github.io/practical-task-ai-marketing-engineer/ playwright test"
+  },
+  "dependencies": {
+    "astro": "7.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
